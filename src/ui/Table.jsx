@@ -63,6 +63,7 @@ const Empty = styled.p`
 const TableContext = createContext();
 
 function Table({ columns, children }) {
+
   return (
     <TableContext.Provider value={{ columns }}>
       <StyledTable role="table">{children}</StyledTable>
